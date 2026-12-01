@@ -169,17 +169,33 @@ I also compare interruptions with focus and starting energy with goal completion
 
 The program calculates a correlation between interruptions and focus when there is enough variation in the data.
 
+
 ## Charts
 
 The program creates five charts using matplotlib:
 
 1. **Daily Study Time:** Minutes studied each day, including no-study days.
+
+   ![Daily Study Time](charts/daily_study_time.png)
+
 2. **Study Time by Module:** Total minutes spent studying each module.
+
+   ![Study Time by Module](charts/study_time_by_module.png)
+
 3. **Focus and Interruptions:** Average focus rating for different numbers of interruptions.
+
+   ![Focus and Interruptions](charts/focus_and_interruptions.png)
+
 4. **Session Length Distribution:** How session durations are spread out.
+
+   ![Session Length Distribution](charts/session_length_distribution.png)
+
 5. **Interruptions vs Focus:** A scatter plot comparing interruptions with focus ratings.
 
+   ![Interruptions vs Focus](charts/interruptions_vs_focus.png)
+
 These charts are saved as PNG files in the `charts` folder.
+
 
 ## Interactive menu
 
@@ -200,6 +216,7 @@ The tests use temporary files and databases so they don't change the main study 
 # Data Collection and Reflection
 
 I began the dataset during reading week in October.
+I recorded study sessions from 26 October to 30 November 2026, collecting 56 sessions across the different modules. I also recorded 11 confirmed no-study days separately in my daily log.
 
 One decision I made early on was not to use fixed study blocks. Some subjects take longer than others, especially when I'm working through Maths problems or completing programming labs. I wanted to record the actual time spent rather than assume every session would last an hour.
 
@@ -232,11 +249,59 @@ The collection process has also made me pay more attention to interruptions, how
 <img src="images/college_study.jpeg" alt="My college study environment" width="650">
 
 
+
 # Findings
+
+After collecting and analysing my data, I recorded 56 study sessions and 11 no-study days. This gave me 3,605 minutes of study time, with an average session lasting 64.4 minutes. I completed 71.4% of the goals I set before starting each session.
+
+## 1. Does location affect my concentration?
+
+My average focus rating at home was 3.75 out of 5, compared with 5.00 in the college library.
+
+At first, this suggests that I was more focused when studying in the college library. However, I only recorded three sessions there, compared with 53 at home. Because of this difference, I cannot make a fair comparison or conclude that the library is necessarily a better study environment.
+
+## 2. Does the time of day affect my focus?
+
+Morning sessions had the highest average focus rating at 4.04 out of 5. Afternoon sessions averaged 3.65, while evening sessions averaged 3.57.
+
+This suggests that I generally concentrated better during the morning. My focus ratings tended to decrease later in the day, although other factors such as energy levels and interruptions may also have influenced this.
+
+## 3. Do interruptions and energy levels affect productivity?
+
+I found a negative correlation of -0.65 between the number of interruptions and my focus rating.
+
+Sessions with no interruptions had an average focus rating of 5.00, while sessions with three interruptions averaged 3.00. This suggests that interruptions were associated with lower concentration in my recorded sessions.
+
+Energy levels also showed an interesting pattern. When I started a session with an energy rating of 3, I completed 51.6% of my goals. For sessions where my starting energy was rated 4, the completion rate was 100%.
+
+This suggests that starting with more energy may have helped me complete my planned work. However, these results show an association rather than proving that energy or interruptions directly caused the differences.
+
+## 4. Differences between modules
+
+Maths for Data Science had the highest number of recorded sessions, with 21 sessions totalling 1,380 minutes.
+
+Databases followed with 18 sessions and 1,135 minutes. Analytics for Decision Making accounted for 445 minutes, Web Development for 405 minutes, and Data Centric Programming for 240 minutes.
+
+This shows that most of my recorded study time was spent on Maths and Databases during the collection period.
+
+## 5. Limitations
+
+There are a few limitations to my findings.
+
+Firstly, focus and energy ratings are based on my own judgement, so they are subjective. Secondly, the number of sessions recorded in the college library was much smaller than the number recorded at home. Finally, my study routine changed following my knee injury in November, which affected the consistency of my collection period.
+
+These factors are important when interpreting the results. The findings describe patterns in my recorded study sessions rather than proving that the same patterns would apply to everyone.
+
+## 6. Overall conclusion
+
+Overall, collecting and analysing my own study data helped me understand my study habits in more detail. I found that my focus was generally highest in the morning and that sessions with fewer interruptions tended to have higher focus ratings.
+
+The results also showed differences between modules and study locations. Although the dataset has some limitations, it gave me a better understanding of how I organise my study time and which factors appear to influence my concentration.
+
 
 # List of files in the project
 
-| Files | Source |
+| File/Folder | Purpose |
 |---|---|
 | `README.md` | Project documentation |
 | `collection_diary.md` | My data collection diary |
@@ -276,7 +341,7 @@ I learned more about validating data before inserting it into a database, writin
 
 I also got more practice with matplotlib, especially choosing graphs that make sense for the data rather than just creating charts for the sake of it.
 
-Another useful part was testing. Writing tests helped me check whether the program would handle incorrect values, duplicate records and database errors properly.
+Another useful part was testing. Writing tests helped me check whether the program would handle incorrect values, duplicate records and database errors properly. I also learned how to create a separate test environment with its own folders, files and temporary databases, so I could test different scenarios without affecting my actual project data. This is something I'll definitely carry forward into future projects.
 
 I also learned that collecting your own data isn't always straightforward. Your routine can change, you can miss days, and you have to think carefully about what the measurements actually mean.
 
