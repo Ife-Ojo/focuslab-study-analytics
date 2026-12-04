@@ -2,8 +2,6 @@
 
 **FocusLab - Study Analytics**
 
-[Assignment Brief](https://github.com/skooter500/dcp26-assignment/blob/main/dataset_assignment.md)
-
 # Questions
 
 For this assignment, I decided to collect data about my own study habits.
@@ -69,64 +67,6 @@ I collect information about my study sessions and save it in CSV files. The prog
 I also use matplotlib to create graphs showing things such as total study time, differences between modules, session lengths and the relationship between interruptions and focus.
 
 The application has a menu that allows a user to explore the data without having to write SQL queries themselves.
-
-# Instructions for use
-
-The project requires Python 3, pandas and matplotlib.
-
-Download or clone the repository and open a terminal in the project folder.
-
-**1. Install the required libraries:**
-
-```
-pip install -r requirements.txt
-```
-
-**2. Load the CSV data into SQLite:**
-
-```
-python load_data.py
-```
-
-This creates `focuslab.db` using the data stored in the CSV files.
-
-**3. Start the application:**
-
-```
-python app.py
-```
-
-The main menu has the following options:
-
-| Option | Function |
-|---|---|
-| 1 | Run SQL reports |
-| 2 | Filter study sessions by module and location |
-| 3 | Run pandas analysis and update charts |
-| 4 | View a saved chart |
-| 5 | Add today's completed study session |
-| 6 | Edit or delete a recorded session |
-| 0 | Exit |
-
-Option 3 generates the charts and saves them in the `charts` folder. Option 4 opens a selected chart.
-
-The user can also add completed sessions or correct existing records through the menu.
-
-If either CSV file is changed manually, run `python load_data.py` again to update the database.
-
-**Running the tests:**
-
-```
-python test_validation.py
-```
-
-**Checking the database:**
-
-```
-python check_database.py
-```
-
-The database checker displays the number of study sessions, the number of no-study days and whether any dates appear in both tables.
 
 # How it works:
 
